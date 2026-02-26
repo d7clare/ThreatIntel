@@ -1,0 +1,30 @@
+# Sensitive files - DO NOT COMMIT
+config.json
+
+# Cache and database
+ioc_cache.db
+*.db
+
+# Log files
+*.log
+search_history.txt
+
+# Test files
+safe_test.txt
+
+# Executables (too large)
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
